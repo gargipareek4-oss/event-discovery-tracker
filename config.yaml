@@ -1,0 +1,5 @@
+# Event Discovery – config (city = Jaipur)
+city: Jaipur
+region_code: ""
+output_file: events.xlsx
+schedule_minutes: 60

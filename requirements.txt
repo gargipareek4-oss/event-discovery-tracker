@@ -1,0 +1,5 @@
+# Event Discovery & Tracking Tool – Pixie Assignment
+requests>=2.31.0
+openpyxl>=3.1.2
+schedule>=1.2.0
+PyYAML>=6.0
